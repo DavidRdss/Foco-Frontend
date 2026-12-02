@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "Foco",
+    "slug": "foco-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "resizeMode": "contain",
+      "backgroundColor": "#F4F6FB"
+    },
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "backgroundColor": "#F4F6FB"
+      },
+      "edgeToEdgeEnabled": true
+    }
+  }
+}
